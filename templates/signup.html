@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAW site</title>   
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <script src="{% static 'js/scripts.js' %}"></script>
+</head>
+<body>
+    <header>
+        <h1>Sign Up for RAW site</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Create a New Account</h2>
+            <form method="get" action="/signup/">
+                {% csrf_token %}
+            <div>
+                <label>Username:</label>
+                <input type="text" name="username" required >
+            </div>
+            <div>
+                <label>Email:</label>
+                <input type="email" name="email" required>
+            </div>
+            <div>
+                <label>Password:</label>
+                <input type="password" name="password1" required>
+            </div>
+            <div>
+                <label>Confirm Password:</label>
+                <input type="password" name="password2" required>
+            </div>
+            <button type="submit">Sign Up</button>
+            </form>
+            <p>Already have account? <a href="/login/">Login</a></p>
+
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 RAW site. All rights reserved.</p>
+    </footer>
+</body>
+</html>

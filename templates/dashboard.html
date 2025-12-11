@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAW E-commerce</title>
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+    <script src="{% static 'js/dashboard.js' %}"></script>
+</head>
+<body>
+    <header>
+        <h1>Dashboard</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Welcome, {{ user.username }}</h2>
+            <p>Here is your dashboard overview.</p>
+            <!-- Dashboard content goes here -->
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 RAW E-commerce. All rights reserved.</p>
+    </footer>
+</body>
+</html>
